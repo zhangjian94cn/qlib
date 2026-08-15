@@ -37,7 +37,7 @@ jobs:
 
       - name: Set up Python ${{ matrix.python-version }}
         if: needs.release.outputs.release_created == 'true'
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v7
         with:
           python-version: ${{ matrix.python-version }}
 
@@ -83,7 +83,7 @@ jobs:
 
       - name: Set up Python ${{ matrix.python-version }}
         if: needs.release.outputs.release_created == 'true'
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v7
         with:
           python-version: ${{ matrix.python-version }}
 
