@@ -65,7 +65,7 @@ dev = [
 # pytorch can't fully support Numpy version above 2.0, so, when you want to install torch,
 # it will limit the version of Numpy less than 2.0.
 rl = [
-  "tianshou<=0.4.10",
+  "tianshou<=2.0.1",
   "torch",
   "numpy<2.0.0",
 ]
