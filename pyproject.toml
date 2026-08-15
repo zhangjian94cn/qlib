@@ -87,7 +87,7 @@ docs = [
   "sphinx",
   "sphinx_rtd_theme",
   "readthedocs_sphinx_ext",
-  "snowballstemmer<3.0",
+  "snowballstemmer<3.2",
 ]
 package = [
   "twine",
