@@ -73,7 +73,7 @@ rl = [
 lint = [
   "black",
   "pylint",
-  "mypy<1.5.0",
+  "mypy<1.20.3",
   "flake8",
   "nbqa",
 ]
