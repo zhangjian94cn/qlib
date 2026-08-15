@@ -10,7 +10,7 @@ idna==3.3
 loguru==0.6.0
 lxml==4.9.1
 multitasking==0.0.10
-numpy==1.22.2
+numpy==1.26.4
 outcome==1.1.0
 pandas==1.4.1
 pycoingecko==2.2.0
